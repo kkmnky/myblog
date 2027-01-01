@@ -5,9 +5,17 @@
   <link>https://kmnky.dev</link>
   <description>しがないSREのブログです。アプリ・インフラ問わず興味があって学習したことや読んだ本の内容を備忘録として不定期に記事にします。</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 26 Sep 2026 17:28:36 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:04:37 GMT</lastBuildDate>
   <atom:link href="https://kmnky.dev/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+  <title>2026年の振り返りと2027年の目標</title>
+  <link>https://kmnky.dev/posts/2027/20270101_looking-back</link>
+  <guid>https://kmnky.dev/posts/2027/20270101_looking-back</guid>
+  <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+  <description>2026年の目標に対する振り返りと2027年に向けて</description>
+  <category>目標</category>
+</item>
+<item>
   <title>PEK2026 に参加しました</title>
   <link>https://kmnky.dev/posts/2026/20260927_pek2026</link>
   <guid>https://kmnky.dev/posts/2026/20260927_pek2026</guid>
